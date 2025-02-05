@@ -1,0 +1,50 @@
+.footer {
+  padding-bottom: 70px;
+}
+
+.title {
+  margin: 0 0 70px;
+  color: #fff;
+  font-family: Preahvihear;
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.5px;
+}
+
+.descriptionBox {
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: 31px;
+  p,
+  a {
+    margin: 0 0 31px;
+    color: #fff;
+    font-family: Preahvihear;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.3px;
+  }
+  a {
+    display: block;
+    margin: 0;
+    text-decoration: none;
+  }
+}
+
+.iconBox {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  a {
+    display: block;
+    text-decoration: none;
+    img {
+      width: 18px;
+      height: 18px;
+    }
+  }
+}

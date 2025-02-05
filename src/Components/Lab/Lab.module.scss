@@ -1,0 +1,142 @@
+.lab {
+  padding-top: 140px;
+  margin-bottom: 200px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 200px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+
+  .textBox {
+    span {
+      display: block;
+      color: #9857d3;
+      font-family: Poppins;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      letter-spacing: 0.32px;
+    }
+
+    h3 {
+      margin: 0 0 56px;
+      color: #ccd6f6;
+      font-family: Poppins;
+      font-size: 34px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      letter-spacing: 0.68px;
+    }
+
+    .descriptionBox {
+      width: 669px;
+      margin-bottom: 36px;
+      padding: 28px 50px;
+      border-radius: 14px;
+      background-image: radial-gradient(
+        151.92% 127.02% at 15.32% 21.04%,
+        rgba(105, 59, 147, 0.2) 0%,
+        rgba(110, 191, 244, 0.04) 77.08%,
+        rgba(70, 144, 212, 0) 100%
+      );
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-blend-mode: overlay, normal;
+      backdrop-filter: blur(40px);
+
+      p {
+        margin: 0;
+        color: #ccd6f6;
+        font-family: Poppins;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        text-align: justify;
+      }
+    }
+
+    .btnBox {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      a {
+        display: block;
+        text-decoration: none;
+      }
+    }
+  }
+
+  .imageBox {
+    position: relative;
+    width: 568px;
+    height: 354px;
+    .gradient {
+      position: absolute;
+      top: -230px;
+      left: -280px;
+      z-index: -2;
+      display: block;
+      width: 851px;
+      height: 729px;
+      background-image: url("/GradientLab.png");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-blend-mode: overlay, normal;
+    }
+    .bgColor {
+      position: absolute;
+      right: 30px;
+      bottom: 0;
+      z-index: -1;
+      width: 612px;
+      height: 384px;
+      border-radius: 10px;
+      background-color: #2b215a;
+    }
+    img {
+      position: absolute;
+      bottom: 0;
+      left: -30px;
+      z-index: -1;
+      width: 568px;
+      height: 354px;
+      border-radius: 10px 0 10px 0;
+    }
+  }
+
+  &:nth-child(odd) {
+    flex-direction: row;
+  }
+  &:nth-child(even) {
+    flex-direction: row-reverse;
+
+    .textBox {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+    .imageBox {
+      .gradient {
+        left: 40px;
+      }
+      .bgColor {
+        left: 30px;
+      }
+      img {
+        left: 30px;
+        border-radius: 0 10px 0 10px;
+      }
+    }
+  }
+}
