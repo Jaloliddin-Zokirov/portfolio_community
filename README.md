@@ -1,8 +1,27 @@
-# React + Vite
+# Portfolio — Community
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A purple-themed personal portfolio — *"A developer who judges a book by its cover"* — built with React, Vite and Sass.
 
-Currently, two official plugins are available:
+**Live demo:** [portfolio-communitys.netlify.app](https://portfolio-communitys.netlify.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+
+- Hero section with a typewriter-style headline
+- About, work experience, tech stack and Lab (projects) sections
+- Responsive layout styled with Sass modules
+
+## Tech stack
+
+React · Vite · Sass (CSS Modules) · React Router
+
+## Getting started
+
+```bash
+npm install
+npm run dev       # http://localhost:5173
+npm run build     # production build → dist/
+```
+
+---
+
+Made by [Jaloliddin Zokirov](https://jzzdev.uz)
